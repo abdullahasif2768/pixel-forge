@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pixel forge</title>
+
+    <style>
+        /* General styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0078ff;
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav {
+            background: #005ecb;
+            padding: 0.8rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffdd57;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #0078ff;
+            margin-bottom: 10px;
+        }
+
+        .about img {
+            width: 160px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 30px;
+        }
+
+        button {
+            background: #0078ff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #005ecb;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Built with HTML AND HARDWORK</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <img src="pixel forge logo.png" alt="My logo" width="120">
+        <p>Hello! I’m learning how to build websites. This is my very first project made with simple HTML, CSS, and
+            JavaScript. I enjoy technology, gaming, coding, and creativity!</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <p>Here are a few of my small projects and ideas:</p>
+        <ul>
+            <li>🌐 Personal Portfolio</li>
+            <li>🎮 Gaming info</li>
+            <li>⚔️ Fantasy Story Website</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>If you’d like to get in touch, click the button below:</p>
+        <button onclick="showMessage()">Say Hello 👋</button>
+        <p id="message" style="margin-top:10px;"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 My Website | Made with ❤️ and HTML</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById('message').textContent = "Thanks for visiting! Have a great day!";
+        }
+    </script>
+</body>
+
+</html>
